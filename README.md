@@ -1,6 +1,6 @@
 <!-- Banner superior -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:059669,100:10B981&height=180&section=header&text=Felipe%20Villa&fontSize=46&fontColor=ffffff&desc=Ingeniero%20en%20Sistemas%20Computacionales&descAlignY=72&descSize=18" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:059669,100:10B981&height=180&section=header&text=Felipe%20Ezequiel%20Villa%20Zamora&fontSize=46&fontColor=ffffff&desc=Ingeniero%20en%20Sistemas%20Computacionales&descAlignY=72&descSize=18" width="100%" />
 </p>
 
 <!-- Contacto rápido -->
