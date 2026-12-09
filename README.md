@@ -43,8 +43,8 @@ Ingeniero en Sistemas Computacionales con especialidad en Ciencia de Datos e Int
 ### Estadísticas de GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&bg_color=0B1311&title_color=10B981&icon_color=34D399&text_color=E2F5EE&border_color=059669" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&bg_color=0B1311&title_color=10B981&text_color=E2F5EE&border_color=059669" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=EzequielVZ&show_icons=true&bg_color=0B1311&title_color=10B981&icon_color=34D399&text_color=E2F5EE&border_color=059669" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EzequielVZ&layout=compact&bg_color=0B1311&title_color=10B981&text_color=E2F5EE&border_color=059669" />
 </p>
 
 <!--
